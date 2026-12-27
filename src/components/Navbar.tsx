@@ -108,7 +108,7 @@ export function Navbar() {
         {/* CTA */}
         <div className="hidden md:block">
           <button
-            onClick={() => window.dispatchEvent(new CustomEvent("open-launch-modal"))}
+            onClick={() => window.dispatchEvent(new CustomEvent("skip-to-section", { detail: { targetId: "contact" } }))}
             className="inline-flex items-center justify-center px-5 py-2 text-[12px] font-medium tracking-wide text-brand-text-secondary hover:text-brand-ivory border border-[var(--color-metallic-gold-shadow)]/30 hover:border-[var(--color-metallic-gold-shadow)]/70 hover:bg-white/5 transition-all duration-300 rounded-sm"
           >
             Start a Conversation
@@ -150,7 +150,7 @@ export function Navbar() {
                 <button
                   onClick={() => {
                     setMobileMenuOpen(false);
-                    window.dispatchEvent(new CustomEvent("open-launch-modal"));
+                    window.dispatchEvent(new CustomEvent("skip-to-section", { detail: { targetId: "contact" } }));
                   }}
                   className="inline-flex w-full items-center justify-center px-6 py-3 text-[13px] font-medium tracking-wide text-brand-text-secondary hover:text-brand-ivory border border-[var(--color-metallic-gold-shadow)]/30 hover:border-[var(--color-metallic-gold-shadow)]/70 hover:bg-white/5 transition-all duration-300 rounded-sm"
                 >

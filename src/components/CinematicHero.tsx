@@ -363,7 +363,7 @@ export function CinematicHero() {
             style={{ opacity: isReducedMotion ? (idx === 0 ? 1 : 0) : idx === 0 ? 1 : 0 }}
             muted
             playsInline
-            preload="auto"
+            preload={idx === 0 ? "auto" : "metadata"}
           />
         ))}
 
@@ -410,7 +410,7 @@ export function CinematicHero() {
                       </Link>
 
                       <button
-                        onClick={() => window.dispatchEvent(new CustomEvent("open-launch-modal"))}
+                        onClick={() => window.dispatchEvent(new CustomEvent("skip-to-section", { detail: { targetId: "contact" } }))}
                         className="group inline-flex items-center justify-center px-8 py-4 text-[13px] font-medium tracking-wide text-brand-ivory border border-[var(--color-metallic-gold-shadow)]/40 bg-transparent hover:border-[var(--color-metallic-gold-mid)] transition-all duration-300 rounded-[2px]"
                       >
                         Start a Conversation
